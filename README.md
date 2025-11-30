@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # ACME Solar Production Prediction
 
@@ -98,3 +99,6 @@ Hildana Kebede
 Hildana.kebede@student.ie.edu
 https://www.linkedin.com/in/hildana-kebede/
 
+=======
+# Solar_Production_Prediction_ACME
+>>>>>>> c34995b268a4ae1fddc3bc9bc05ff89167eeba07
